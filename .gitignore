@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+backend/.env
+backend/.venv/
+backend/placematrix.db
+backend/uploads/
+__pycache__/
+*.py[cod]
